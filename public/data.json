@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "country": "India",
+    "type": "Batsman",
+    "rating": 9.5,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1500000,
+    "playerImg": "https://i.ibb.co.com/cKDdhbnJ/photo.png"
+  },
+  {
+    "id": 2,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "type": "Batsman",
+    "rating": 9.3,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1400000,
+    "playerImg": "https://i.ibb.co.com/cKDdhbnJ/photo.png"
+  },
+  {
+    "id": 3,
+    "name": "Ben Stokes",
+    "country": "England",
+    "type": "All-rounder",
+    "rating": 9.0,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 1600000,
+    "playerImg": "https://i.ibb.co.com/cKDdhbnJ/photo.png"
+  },
+  {
+    "id": 4,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "type": "Batsman",
+    "rating": 9.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1300000,
+    "playerImg": "https://i.ibb.co.com/hJJCjjBx/photo.png"
+  },
+  {
+    "id": 5,
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "type": "Bowler",
+    "rating": 9.4,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 1450000,
+    "playerImg": "https://i.ibb.co.com/cKDdhbnJ/photo.png"
+  },
+  {
+    "id": 6,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "type": "All-rounder",
+    "rating": 9.1,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": 1350000,
+    "playerImg": "https://i.ibb.co.com/cKDdhbnJ/photo.png"
+  },
+  {
+    "id": 7,
+    "name": "Joe Root",
+    "country": "England",
+    "type": "Batsman",
+    "rating": 9.0,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1250000,
+    "playerImg": "https://i.ibb.co.com/cKDdhbnJ/photo.png"
+  },
+  {
+    "id": 8,
+    "name": "David Warner",
+    "country": "Australia",
+    "type": "Batsman",
+    "rating": 8.9,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 1200000,
+    "playerImg": "https://i.ibb.co.com/cKDdhbnJ/photo.png"
+  },
+  {
+    "id": 9,
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "type": "Bowler",
+    "rating": 8.8,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Left-arm fast-medium",
+    "price": 1150000,
+    "playerImg": "https://i.ibb.co.com/cKDdhbnJ/photo.png"
+  },
+  {
+    "id": 10,
+    "name": "Jos Buttler",
+    "country": "England",
+    "type": "Wicketkeeper-Batsman",
+    "rating": 9.1,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "N/A",
+    "price": 1500000,
+    "playerImg": "https://i.ibb.co.com/cKDdhbnJ/photo.png"
+  }
+]
