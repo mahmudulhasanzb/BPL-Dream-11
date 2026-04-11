@@ -8,7 +8,7 @@ const SelectedCard = ({ selectedPlayers, handleDeletSelectedPlayer }) => {
       {selectedPlayers.length === 0 ? (
         <div className="flex justify-center items-center h-screen">
           <p className="text-center text-xl font-bold text-red-500">
-            No players selected
+            No player selected
           </p>
         </div>
       ) : (

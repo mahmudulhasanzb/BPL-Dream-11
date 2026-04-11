@@ -1,11 +1,10 @@
-import { Suspense, useState } from 'react'
-import './App.css'
-import Navbar from './components/homepage/Navbar/Navbar'
-import Banner from './components/homepage/Banner/Banner'
-import Players from './components/homepage/Players/Players'
-import { ToastContainer } from 'react-toastify'
-import 'react-toastify/dist/ReactToastify.css'
-
+import { Suspense, useState, useMemo } from 'react';
+import './App.css';
+import Navbar from './components/homepage/Navbar/Navbar';
+import Banner from './components/homepage/Banner/Banner';
+import Players from './components/homepage/Players/Players';
+import { ToastContainer } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 // const fetchPlayers = async() => {
 //   const res = await fetch('/data.json');
@@ -13,13 +12,13 @@ import 'react-toastify/dist/ReactToastify.css'
 // }
 
 const fetchPlayers = async () => {
-  const res = await fetch('data.json')
-  return await res.json()
-}
+  const res = await fetch('data.json');
+  return await res.json();
+};
 
 function App() {
-  const playersPromise = fetchPlayers();
-  const [coin, setCoin] = useState(3000000)
+  const playersPromise = useMemo(() => fetchPlayers(), []);
+  const [coin, setCoin] = useState(3000000);
 
   return (
     <>
@@ -49,4 +48,4 @@ function App() {
   );
 }
 
-export default App
+export default App;
