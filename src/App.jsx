@@ -1,52 +1,36 @@
-import { Suspense, useState } from 'react'
-import './App.css'
-import Navbar from './components/homepage/Navbar/Navbar'
-import Banner from './components/homepage/Banner/Banner'
-import Players from './components/homepage/Players/Players'
-import { ToastContainer } from 'react-toastify'
-import 'react-toastify/dist/ReactToastify.css'
+import React, { useEffect, useState } from 'react';
 
+const App = () => {
+    const [data, setData] = useState(null);
+    const [error, setError] = useState(null);
 
-// const fetchPlayers = async() => {
-//   const res = await fetch('/data.json');
-//   return await res.json();
-// }
+    useEffect(() => {
+        const fetchData = async () => {
+            try {
+                const response = await fetch('https://api.example.com/data'); // Ensure this API endpoint is secure and uses HTTPS
+                if (!response.ok) {
+                    throw new Error('Network response was not ok');
+                }
+                const result = await response.json();
+                setData(result);
+            } catch (error) {
+                setError(error.message);
+            }
+        };
 
-const fetchPlayers = async () => {
-  const res = await fetch('data.json')
-  return await res.json()
-}
+        fetchData();
+    }, []);
 
-function App() {
-  const playersPromise = fetchPlayers();
-  const [coin, setCoin] = useState(3000000)
+    if (error) {
+        return <div>Error: {error}</div>;
+    }
 
-  return (
-    <>
-      <Navbar coin={coin}></Navbar>
-      <Banner></Banner>
-      <Suspense
-        fallback={
-          <div className="flex justify-center items-center h-screen">
-            <span className="loading loading-bars loading-xs"></span>
-            <span className="loading loading-bars loading-sm"></span>
-            <span className="loading loading-bars loading-md"></span>
-            <span className="loading loading-bars loading-lg"></span>
-            <span className="loading loading-bars loading-xl"></span>
-          </div>
-        }
-      >
-        <Players
-          playersPromise={playersPromise}
-          setCoin={setCoin}
-          coin={coin}
-        ></Players>
-      </Suspense>
+    return (
+        <div>
+            <h1>Fetched Data</h1>
+            {data ? <pre>{JSON.stringify(data, null, 2)}</pre> : <p>Loading...</p>}
+        </div>
+    );
+};
 
-      {/* Toastify */}
-      <ToastContainer />
-    </>
-  );
-}
-
-export default App
+export default App;
