@@ -1,4 +1,3 @@
-import React from 'react'
 import { MdDelete } from 'react-icons/md';
 import { FaUser } from 'react-icons/fa';
 
@@ -12,10 +11,10 @@ const SelectedCard = ({ selectedPlayers, handleDeletSelectedPlayer }) => {
           </p>
         </div>
       ) : (
-        selectedPlayers.map((player, index) => {
+        selectedPlayers.map(player => {
           return (
             <div
-              key={index}
+              key={player.id}
               className="flex justify-between items-center gap-4 p-10 rounded-2xl border border-red-500 mt-4 mb-4"
             >
               <div className="flex items-center gap-4">
@@ -48,4 +47,4 @@ const SelectedCard = ({ selectedPlayers, handleDeletSelectedPlayer }) => {
   );
 };
 
-export default SelectedCard
+export default SelectedCard;

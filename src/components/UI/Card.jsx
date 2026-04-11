@@ -3,17 +3,17 @@ import { FaUser, FaFlag } from 'react-icons/fa';
 import { toast } from 'react-toastify';
 
 function Card({ player, setCoin, coin, setSelectedPlayers, selectedPlayers }) {
-  const [isSelected, setIsSelected] = useState(false)
+  const [isSelected, setIsSelected] = useState(false);
   const handleChosePlayer = () => {
     if (coin < player.price) {
       toast.error("You don't have enough coins");
       return;
     }
-    toast.success(`${player.name} is selected`)
+    toast.success(`${player.name} is selected`);
     setIsSelected(true);
-    setCoin(coin - player.price)
-    setSelectedPlayers([...selectedPlayers, player])
-  }
+    setCoin(coin - player.price);
+    setSelectedPlayers([...selectedPlayers, player]);
+  };
 
   return (
     <div className="card bg-base-100 shadow-sm border border-red-500 ">
@@ -43,11 +43,17 @@ function Card({ player, setCoin, coin, setSelectedPlayers, selectedPlayers }) {
 
         <div className="card-actions justify-between items-center">
           <p className="font-semibold">Price: ${player.price}</p>
-          <button onClick={handleChosePlayer} disabled={isSelected} className="btn btn-ghost">{ isSelected ? "Selected" : "Chose Player"   }</button>
+          <button
+            onClick={handleChosePlayer}
+            disabled={isSelected}
+            className="btn btn-ghost"
+          >
+            {isSelected ? 'Selected' : 'Chose Player'}
+          </button>
         </div>
       </div>
     </div>
   );
 }
 
-export default Card
+export default Card;

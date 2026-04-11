@@ -1,4 +1,3 @@
-import React from 'react';
 import dollarImg from '../../../assets/dollar1.png';
 
 function Navbar({ coin }) {
