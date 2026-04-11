@@ -20,7 +20,7 @@ const SelectedCard = ({ selectedPlayers, handleDeletSelectedPlayer }) => {
               <div className="flex items-center gap-4">
                 <img
                   className="max-w-20 h-[75px] rounded-md"
-                  src="https://i.ibb.co.com/hJJjjBx/oto.png"
+                  src={player.playerImg}
                 />
                 <div>
                   <h2 className="font-bold text-xl flex items-center gap-2">

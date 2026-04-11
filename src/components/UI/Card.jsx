@@ -3,14 +3,25 @@ import { FaUser, FaFlag } from 'react-icons/fa';
 import { toast } from 'react-toastify';
 
 function Card({ player, setCoin, coin, setSelectedPlayers, selectedPlayers }) {
-  const [isSelected, setIsSelected] = useState(false);
+  const isSelected = selectedPlayers.find(p => p.id === player.id);
+
   const handleChosePlayer = () => {
+    if (isSelected) {
+      toast.error('Player already selected');
+      return;
+    }
+
+    if (selectedPlayers.length >= 6) {
+      toast.error('Maximum 6 players can be selected');
+      return;
+    }
+
     if (coin < player.price) {
       toast.error("You don't have enough coins");
       return;
     }
+
     toast.success(`${player.name} is selected`);
-    setIsSelected(true);
     setCoin(coin - player.price);
     setSelectedPlayers([...selectedPlayers, player]);
   };

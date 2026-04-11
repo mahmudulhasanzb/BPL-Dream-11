@@ -12,7 +12,7 @@ const Players = ({ playersPromise, coin, setCoin }) => {
         {selectedType == 'available' ? (
           <h2 className="text-xl font-bold"> Available Players</h2>
         ) : (
-          <h2 className="text-xl font-bold"> Selected Players({selectedPlayers.length}/{players.length})</h2>
+          <h2 className="text-xl font-bold"> Selected Players({selectedPlayers.length}/6)</h2>
         )}
 
         <div className="flex items-center gap-2">

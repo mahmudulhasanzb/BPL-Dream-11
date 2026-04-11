@@ -23,7 +23,7 @@ function App() {
   return (
     <>
       <Navbar coin={coin}></Navbar>
-      <Banner></Banner>
+      <Banner setCoin={setCoin} coin={coin}></Banner>
       <Suspense
         fallback={
           <div className="flex justify-center items-center h-screen">

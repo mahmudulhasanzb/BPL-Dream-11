@@ -8,7 +8,7 @@ const SelectedPlayers = ({
   coin,
 }) => {
   const handleDeletSelectedPlayer = player => {
-    const filteredPlayers = selectedPlayers.filter(p => p.name !== player.name);
+    const filteredPlayers = selectedPlayers.filter(p => p.id !== player.id);
     setSelectedPlayers(filteredPlayers);
     setCoin(coin + player.price);
   };
